@@ -52,7 +52,7 @@ This is how you will create footnotes on your webpage.[^1]
 
 [^1]: 1. Animas Museum, Ironing,
 
-[^2]: 2. Reading Museum Service, Victorian Home Life, 5,
+[^1]: 2. Reading Museum Service, Victorian Home Life, 5,
 
 ## This is a section header - replace this text with a section title for your web essay
 
