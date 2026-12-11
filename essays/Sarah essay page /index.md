@@ -81,6 +81,23 @@ I found interesting how although the technology was updated, what was expected o
 
 In truth, companies were selling more than just irons. They were marketing more abstract ideas as well like, happiness, social status and having a well run household. These advertisements show that while companies market more technically improved devices to the public, they base much of their marketing strategy on societal standards and views.
 
+[^6]: Waage Electric Company, “Better than THREE irons!,” advertisement, 1920s, reproduced in Old & Interesting
+
+
+[^7]: Diana Montaño, *Electrifying Mexico: Technology and the Transformation of a Modern City* (Austin: University of Texas Press, 2021), 197–199.
+
+
+[^8]: Dalli Smokeless Fuel Company, “Marriage Troubles Avoided,” advertisement, n.d., reproduced in Old & Interesting,
+
+
+[^9]: Montaño, *Electrifying Mexico*, 204–207.
+
+
+[^10]: Montaño, *Electrifying Mexico*, 194–195, 199.
+
+
+[^11]: Montaño, *Electrifying Mexico*, 201–202.
+
 ## This is a section header - replace this text with a section title for your web essay
 
 This is sample text that you will replace. Please note that, depending on the complexity of your object, the 3D printing can take any where from 6 hours-48 hours. The submission of the physical object that you printed, an image of which will be uploaded on the website, with an accompanying text of 1000-1200 words will be considered to be the final submission. 
