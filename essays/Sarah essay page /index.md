@@ -25,9 +25,7 @@ The electric iron is an everyday object that shows how electricity changed peopl
 
 {% include electriciron-1.jpeg
   image-path=electriciron-1.jpeg
-  image-width="55%"
- 
-%}
+  image-width="55%"%}
 
 
 
