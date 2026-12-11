@@ -36,13 +36,13 @@ The electric iron is an everyday object that shows how electricity changed peopl
 
 Before electric irons, flat irons, sometimes called sadirons, were most commonly used. These were irons with a flat metal bottom, usually heavy, which was heated using a stove or fireplace. After the iron reached the appropriate temperature wrinkles could be removed. However, once the iron began to cool down the process had to be repeated with a reheated iron. This often required using more than one iron.[^1]
 
-Another type of iron, the box iron, is designed with a small compartment in which some source of fuel could be placed to provide heat. Some box irons were also made to retain heat longer than flat irons. Although more effective than flat irons, these still had to use external sources of heat to be effective.[^1]
+Another type of iron, the box iron, is designed with a small compartment in which some source of fuel could be placed to provide heat. Some box irons were also made to retain heat longer than flat irons. Although more effective than flat irons, these still had to use external sources of heat to be effective.[^2]
 
-Ironing was also unpleasant during the warm months because of the high temperature produced by stoves used to heat the irons. Heavy irons also increased physical strain[^1].
+Ironing was also unpleasant during the warm months because of the high temperature produced by stoves used to heat the irons. Heavy irons also increased physical strain[^3].
 
-At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status[^1].
+At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status[^4].
 
-I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^1]. Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
+I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^5]. Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
 
 Understanding life before electric irons reveals why other more efficient methods would come to be valued so highly in the future. Wrinkle removal was just one of many challenges that ironing posed. It was difficult to manage time and physical energy use with other sources of fuel.
 
@@ -51,9 +51,8 @@ Looking at some of these early methods showed me that what we think of as histor
 
 [^1]: 1. Animas Museum, Ironing, 
 
- 2. Reading Museum Service, Victorian Home Life, 5, 3. Old Treasury Building, “In the Home: Laundry,” 4. Smithsonian Institution, National Museum of American History, “‘Mrs. Potts’ Sad Iron,” 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies (Berkeley: University of California Press, 1988), 90–91.
 
-[^1]: 2. Reading Museum Service, Victorian Home Life, 5,
+[^2]: 2. Reading Museum Service, Victorian Home Life, 5,
 
 ## This is a section header - replace this text with a section title for your web essay
 
