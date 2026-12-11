@@ -97,9 +97,55 @@ In truth, companies were selling more than just irons. They were marketing more 
 [^11]: Montaño, *Electrifying Mexico*, 201–202.
 
 
-## This is a section header - replace this text with a section title for your web essay
+The Electric Iron: A Transformation in Domestic Energy
 
-This is sample text that you will replace. Please note that, depending on the complexity of your object, the 3D printing can take any where from 6 hours-48 hours. The submission of the physical object that you printed, an image of which will be uploaded on the website, with an accompanying text of 1000-1200 words will be considered to be the final submission. 
+For the Museum of Energy, I decided to build a 3D model of a 1930’s electric iron. Often when we think of energy we think of larger innovations such as power plants, factories, and the electrical grid. For my project I wanted to explore energy as experienced by individuals on a more personal level. This particular model of iron is basic, but the story of why and how it came into being, and the effect it had on individual, and particularly gender based, labor in the home is complicated and extensive.
+The history and design of the electric iron
+During the early 1900’s we see the beginning of the extensive use of domestic electric appliances. At this time electricity was expanding into more homes allowing individuals to find alternate ways of performing household tasks.
+An analysis of the construction of an electric iron helps to explain how it functions. Heat is distributed to the clothing by the metal plate. A smaller pointy end allows ironing of smaller pieces of cloth. The handle protects the user’s hand from the heat of the iron. Though rudimentary, these are features of the first iron that would come to set standard functions in all future irons to be built.
+An electric iron is designed with an electric heater within the metal body. When electricity passes through the heater, it causes the heater to release heat energy to the metal body of the iron which the user presses on the wrinkled cloth to smooth it out. This was a vast improvement from older style irons that needed to be reheated on a stove.
+This allowed the user to move and work more freely as they didn’t need to stay near a stove. According to Montaño, with an electric iron users were finally able to iron clothes in other parts of the house that had electricity as well as being away from the stove.[^12]
+The electric iron and energy infrastructure
+While working on this project I also came to realize that the iron is not an independent device. Though it’s a relatively small device, in order for it to function it requires a massive and elaborate system for the production and distribution of energy.
+In The Agency of Assemblages and the North American Blackout, Jane Bennett refers to the electrical grid as an ‘assemblage’ composed of various ‘human and nonhuman’ elements. These elements, working in combination, produce electrical energy. Bennett’s explanation shows that the presence of electricity is dependent upon numerous external relationships of both humans and the tools we create.[^13]
+This reading also illustrated to me that an electric iron is only a tiny element of a giant system. Prior to someone being able to use an electric iron, electricity had to be generated at a power plant, transported through wires to that person’s house, and run through the electrical wiring within that person’s house. This is in addition to the technology used in making the iron itself.
+An electric iron can be used as an illustration of how people’s everyday lives became intertwined with large-scale electrical networks. Most users do not know or care about what goes on with these giant networks, as long as they can use the various appliances to help them with their chores.
+Modernization and unequal access to technology
+The concept of modernization also connects our class to the electric iron. Throughout the course we’ve explored different cultures’ use of technology to alleviate various problems within their societies.
+In The Ideological Origins of the Green Revolution, Benjamin Siegel examines how modernization was implemented in agriculture in India. He illustrates how development programs to increase agricultural output often overlooked the distributional effects.[^14]
+Siegel uses agriculture as his main example, but I found his point can also be applied to other areas of technology such as household appliances. The electric iron is an example of a more advanced, and perhaps modernized technology. However, many people’s homes did not yet have electricity to utilize such an appliance.
+To be able to use the electric iron a family would first have to have electricity, and money to buy the appliance and pay the ongoing cost of electrical power. For families who could not afford this, older more physical methods of ironing would have to suffice.
+In this way modernization was very unequal. Some families would benefit greatly from the invention of the electric iron while many other families would not have been able to make use of it.
+Social inequality and household technology
+This shows that advances in technology often create inequities as well. Bhimull and the other authors in ‘Systemic and Epistemic Racism in the History of Technology’ highlight the ways in which racism is integrated into technologies and why some histories of technologies remain untold.[^15]
+This piece prompted me to look into who has been given visibility in the context of the history of household electrification. Usually manufacturers, inventors, and consumers of household electric appliances are cited, however we must also consider the labor associated with these electric appliances.
+Montaño has explained that people in a household who buy electrical appliances are often not the ones who use them. This is true especially with wealthy people where servants used electrical irons to do the ironing, in order to complete several of their other tasks more easily.[^16]
+This proves that saving of labor with the use of such appliances does not mean giving more time to the laborer to do what they want. For example, an electric iron may make ironing clothes easier but they would still be required to do as many other chores.
+My 3D-printed electric iron
+Constructing a 3D model of a 1930’s electric iron allowed me the opportunity to analyze energy history with physical technology instead of only through written history.
+The shape, flat base and handle of my model were designed on practical requirements of the actual iron, showing interaction with electricity on one hand, and with the user on the other.
+Since my 3D-printed model of the iron does not produce heat, its function is largely decorative to indicate how the iron worked. Its purpose is to assist viewers in imagining how and where electrical energy is introduced in common, everyday objects.
+The iron is often overlooked when examining major advances in the history of science and technology. My interest in the history of the iron revealed things to me about labor within the household, technological advancement, access to that technology, and more, as societies advanced and changed.
+Conclusion
+Prior to completing this project, the only concept of the history of energy I was aware of was big technology. Studying the iron helped me to look at energy history as how people’s domestic environments evolved as new technology became available.
+The electric iron demonstrates that while household activities have changed as a result of technology, we remain reliant on larger processes of power production and supply. Access to modern technologies has further illustrated societal disparities based on wealth and class.
+My 3D printed model electric iron is more than just a wrinkle remover. It shows changes in how energy was used inside homes and what kinds of advancements were made in the fields of industry and technology. At the same time it showcases differences and variations across class, status and wealth.
+
+
+[^12]: Diana Montaño, *Electrifying Mexico: Technology and the Transformation of a Modern City* (Austin: University of Texas Press, 2021), 197–199.
+
+
+[^13]: Jane Bennett, “The Agency of Assemblages and the North American Blackout,” *Public Culture* 17, no. 3 (2005): 445–446.
+
+
+[^14]: Benjamin Siegel, “The Ideological Origins of the Green Revolution,” 187
+
+
+[^15]: Chandra Bhimull et al., “Systemic and Epistemic Racism in the History of Technology,” *Technology and Culture* 63, no. 4 (2022): 935–936.
+
+
+[^16]: Montaño, *Electrifying Mexico*, 199.
+ 
 
 {% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
 
