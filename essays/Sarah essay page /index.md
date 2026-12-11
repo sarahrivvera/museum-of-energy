@@ -23,10 +23,7 @@ tags:
 
 The electric iron is an everyday object that shows how electricity changed people's lives. Today, ironing clothes might seem like a normal household task, but electric irons made the process easier and more convenient than older methods. Before electric irons became common, people used irons that had to be heated on a stove or another heat source. The introduction 
 
-{% include ![Electric iron](sarahrivvera/museum-of-energy/essays/Sarah%20essay%20page/electriciron-1.jpeg)
-  path="sarahrivvera/museum-of-energy/essays/Sarah essay page /electriciron-1.jpeg"
-  width="55%"
-%}
+![Electric iron](electriciron-1.jpeg)
 
 
 
@@ -80,23 +77,6 @@ Social class is also incorporated in these ads. In the case of the Dalli ad, use
 I found interesting how although the technology was updated, what was expected of women remained the same in each advertisement. They did not attempt to understand the cause of women’s plight but instead focused on giving her advanced technology to deal with her burden.
 
 In truth, companies were selling more than just irons. They were marketing more abstract ideas as well like, happiness, social status and having a well run household. These advertisements show that while companies market more technically improved devices to the public, they base much of their marketing strategy on societal standards and views.
-
-[^6]: Waage Electric Company, “Better than THREE irons!,” advertisement, 1920s, reproduced in Old & Interesting
-
-
-[^7]: Diana Montaño, *Electrifying Mexico: Technology and the Transformation of a Modern City* (Austin: University of Texas Press, 2021), 197–199.
-
-
-[^8]: Dalli Smokeless Fuel Company, “Marriage Troubles Avoided,” advertisement, n.d., reproduced in Old & Interesting,
-
-
-[^9]: Montaño, *Electrifying Mexico*, 204–207.
-
-
-[^10]: Montaño, *Electrifying Mexico*, 194–195, 199.
-
-
-[^11]: Montaño, *Electrifying Mexico*, 201–202.
 
 ## This is a section header - replace this text with a section title for your web essay
 
