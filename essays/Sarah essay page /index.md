@@ -51,7 +51,7 @@ Looking at some of these early methods showed me that what we think of as histor
 This is how you will create footnotes on your webpage.[^1]
 
 [^1]: 1. Animas Museum, Ironing,
-[^1]: 2. Reading Museum Service, Victorian Home Life, 5,
+[^2]: 2. Reading Museum Service, Victorian Home Life, 5,
 
 ## This is a section header - replace this text with a section title for your web essay
 
