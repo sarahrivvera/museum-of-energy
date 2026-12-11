@@ -4,6 +4,7 @@ layout: base
 author: Sarah Rivera
 date: 2026-01-01
 header-title: Electric Iron
+header-image: images/
 header-tier: banner
 header-position: center 38%
 thumbnail: electriciron.jpeg
@@ -31,7 +32,21 @@ The electric iron is an everyday object that shows how electricity changed peopl
 
 
 
-This is sample text that you will replace. Your essay on a particular topic in the History of Energy will explain the background and the object you chose to 3D print. The assignment has been designed with twofold intent in mind. First, quite simply the idea is to introduce students to digital humanities and its potential in learning and pedagogical skill set in a upper division class. Second, students will be encouraged to consider the modes and mediums through which a traditional research paper, and all the skills that go into it, can be transferred to other aspects of critical analysis. Students will consider a particular object – the precise nature and shape of which will be decided in consultation with the class instructor – and how it embodies some of the salient themes in this class on history of energy. The object could be specific to a particular society, culture or form of technology but must explore an illustrative example of a history that has not been covered in this class. 
+ Before researching the electric iron, I had never given any thought as to how mundane household tasks were accomplished prior to widespread use of electricity. Ironing is now considered a trivial task, but before electric irons were developed, removing wrinkles from clothes required extensive time and physical effort. Learning about how people ironed before the use of electricity demonstrates how much earlier generations depended upon varying energy sources.
+
+Before electric irons, flat irons, sometimes called sadirons, were most commonly used. These were irons with a flat metal bottom, usually heavy, which was heated using a stove or fireplace. After the iron reached the appropriate temperature wrinkles could be removed. However, once the iron began to cool down the process had to be repeated with a reheated iron. This often required using more than one iron.[^1]
+
+Another type of iron, the box iron, is designed with a small compartment in which some source of fuel could be placed to provide heat. Some box irons were also made to retain heat longer than flat irons. Although more effective than flat irons, these still had to use external sources of heat to be effective.[^2]
+
+Ironing was also unpleasant during the warm months because of the high temperature produced by stoves used to heat the irons. Heavy irons also increased physical strain[^3].
+
+At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status[^4].
+
+I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^5]. Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
+
+Understanding life before electric irons reveals why other more efficient methods would come to be valued so highly in the future. Wrinkle removal was just one of many challenges that ironing posed. It was difficult to manage time and physical energy use with other sources of fuel.
+
+Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives was full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
 
 This is how you will create footnotes on your webpage.[^1]
 
