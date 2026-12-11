@@ -104,6 +104,12 @@ In truth, companies were selling more than just irons. They were marketing more 
 
 [^11]: Montaño, *Electrifying Mexico*, 201–202.
 
+![Electric iron print](IMG_6512.jpeg)
+
+![Electric iron print](IMG_6513.jpeg)
+
+![Electric iron print](IMG_6514.jpeg)
+
 
 The Electric Iron: A Transformation in Domestic Energy
 
