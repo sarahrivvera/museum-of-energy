@@ -54,9 +54,12 @@ Looking at some of these early methods showed me that what we think of as histor
 
 [^2]: 2. Reading Museum Service, Victorian Home Life, 5,
 
+
 [^3] 3. Old Treasury Building, “In the Home: Laundry,”
 
+
 [^4] 4. Smithsonian Institution, National Museum of American History, “‘Mrs. Potts’ Sad Iron,”
+
 
 [^5] 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies
 
