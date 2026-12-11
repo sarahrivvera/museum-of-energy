@@ -58,6 +58,8 @@ Looking at some of these early methods showed me that what we think of as histor
 
 [^5]: 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies
 
+
+
 ![Electric iron adverstisment](IMG_5912.JPG)
 
 ![Electric iron advertisment](IMG_5915.JPG)
