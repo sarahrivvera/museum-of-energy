@@ -48,7 +48,6 @@ Understanding life before electric irons reveals why other more efficient method
 
 Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives was full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
 
-This is how you will create footnotes on your webpage.[^1]
 
 [^1]: 1. Animas Museum, Ironing,
 
