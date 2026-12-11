@@ -49,7 +49,7 @@ Understanding life before electric irons reveals why other more efficient method
 Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives was full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
 
 
-[^1]: 1. Animas Museum, Ironing,
+[^1]: 1. Animas Museum, Ironing,  2. Reading Museum Service, Victorian Home Life, 5, 3. Old Treasury Building, “In the Home: Laundry,” 4. Smithsonian Institution, National Museum of American History, “‘Mrs. Potts’ Sad Iron,” 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies (Berkeley: University of California Press, 1988), 90–91.
 
 [^1]: 2. Reading Museum Service, Victorian Home Life, 5,
 
