@@ -160,4 +160,28 @@ My 3D printed model electric iron is more than just a wrinkle remover. It shows 
 
 ## Bibliography
 
-- Author. *Title*. Publisher, Year.
+
+## Bibliography
+
+- Animas Museum. **Ironing**. Animas Museum, n.d.
+
+- Bennett, Jane. **The Agency of Assemblages and the North American Blackout**. Public Culture, 2005.
+
+- Bhimull, Chandra, et al. **Systemic and Epistemic Racism in the History of Technology**. Technology and Culture, 2022.
+
+- Dalli Smokeless Fuel Company. **Marriage Troubles Avoided**. Dalli Smokeless Fuel Company, n.d.
+
+- Montaño, Diana. **Electrifying Mexico: Technology and the Transformation of a Modern City**. University of Texas Press, 2021.
+
+- Old Treasury Building. **In the Home: Laundry**. Old Treasury Building, n.d.
+
+- Reading Museum Service. **Victorian Home Life**. Reading Museum Service, n.d.
+
+- Schivelbusch, Wolfgang. **Disenchanted Night: The Industrialization of Light in the Nineteenth Century**. University of California Press, 1988.
+
+- Siegel, Benjamin Robert. **The Ideological Origins of the Green Revolution**. Cambridge University Press, 2018.
+
+- Smithsonian Institution. **Mrs. Potts’ Sad Iron**. National Museum of American History, n.d.
+
+- Waage Electric Company. **Better than THREE irons!**. Waage Electric Company, 1920s.
+
