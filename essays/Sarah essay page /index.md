@@ -58,6 +58,12 @@ Looking at some of these early methods showed me that what we think of as histor
 
 [^5]: 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies
 
+essays/Sarah essay page /images/IMG_5912.JPG
+
+
+essays/Sarah essay page /images/IMG_5912.JPG
+
+
 ## Essay 2: Selling Convenience Through Iron Advertisements
 
 Advertisements for household irons depict much more than technical progress. They show how corporations utilized different notions of marriage, gender, class and modernization to sell products. I will look at two examples that promote products powered by different types of energy but rely on similar ideals regarding women’s roles.
