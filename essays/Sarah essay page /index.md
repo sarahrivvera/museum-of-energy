@@ -146,7 +146,7 @@ My 3D printed model electric iron is more than just a wrinkle remover. It shows 
 [^13]: Jane Bennett, “The Agency of Assemblages and the North American Blackout,” *Public Culture* 17, no. 3 (2005): 445–446.
 
 
-[^14]: Benjamin Siegel, “The Ideological Origins of the Green Revolution,” 187
+[^14]: Benjamin Robert Siegel, “The Ideological Origins of the Green Revolution,” in *Hungry Nation: Food, Famine, and the Making of Modern India* (Cambridge: Cambridge University Press, 2018), 187.
 
 
 [^15]: Chandra Bhimull et al., “Systemic and Epistemic Racism in the History of Technology,” *Technology and Culture* 63, no. 4 (2022): 935–936.
