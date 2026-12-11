@@ -63,9 +63,25 @@ Looking at some of these early methods showed me that what we think of as histor
 
 [^5]: 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies
 
-## This is a section header - replace this text with a section title for your web essay
+## Essay 2: Selling Convenience Through Iron Advertisements
 
-This is sample text that you will replace. You will be expected to think about an object to your topic in the History of Energy. Then you will trace online an image that could best help generate a 3D printed object. Your own website will be under construction and published via GitHub. 
+Advertisements for household irons depict much more than technical progress. They show how corporations utilized different notions of marriage, gender, class and modernization to sell products. I will look at two examples that promote products powered by different types of energy but rely on similar ideals regarding women’s roles.
+
+An advertisement created by Waage Electric Company in the 1920s highlights the electric iron’s capability of three different settings. In the background of this advertisement, is a woman ironing. Electricity allowed more regulation of heat, hence the three heat settings shown in the advertisement.[^6]
+
+The positioning of the woman in this ad clearly focuses more on the technical development of the electric iron. While the iron makes the job quicker and easier to do, in reality the woman still has to iron all of her clothes.
+
+As Diana Montaño describes in ‘Becoming Electro-Domésticas’, advertisements for electric irons also described how convenient they were to use. With other types of irons women had to keep several hot irons on the stove and take breaks to switch them out. Electric irons avoided this.[^7] While women’s tasks did not change with the use of electricity in the home, some became somewhat easier to do.
+
+The second advertisement is for the Dalli Smokeless Fuel Company. It takes a different strategy. The ad ties ironing to marital problems and suggests that ironing in uncomfortable conditions may lead wives and domestic help to be unhappy. The ad claims that use of their product would ease the burden on women and also help the wallet.[^8]
+
+Although the Dalli iron is not electric, similar strategies are used in both types of advertisements to market products used for household chores. Instead of just marketing a better iron, this advertisement makes people believe that purchasing this product will help improve their marriage. Montaño talks about similar notions used in Mexican ads and other media that promote the idea that it is the woman’s job to ensure happiness in the home.[^9]
+
+Social class is also incorporated in these ads. In the case of the Dalli ad, use of the term “servants” is telling. Most people who purchased this iron wouldn’t have been the ones using it. According to Montaño, the acquisition of modern appliances was also used to show off middle class status by Mexican families who also had servants do the actual labor.[^10] Also, in her writing, Montaño compares Mexican and American advertisements and shows that modern appliances, like the iron, further supported racism.[^11]
+
+I found interesting how although the technology was updated, what was expected of women remained the same in each advertisement. They did not attempt to understand the cause of women’s plight but instead focused on giving her advanced technology to deal with her burden.
+
+In truth, companies were selling more than just irons. They were marketing more abstract ideas as well like, happiness, social status and having a well run household. These advertisements show that while companies market more technically improved devices to the public, they base much of their marketing strategy on societal standards and views.
 
 ## This is a section header - replace this text with a section title for your web essay
 
