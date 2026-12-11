@@ -40,11 +40,12 @@ Another type of iron, the box iron, is designed with a small compartment in whic
 
 Ironing was also unpleasant during the warm months because of the high temperature produced by stoves used to heat the irons. Heavy irons also increased physical strain[^1].
 
-At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status[^4].
+At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status[^1].
 
-I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^5]. Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
+I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^1]. Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
 
 Understanding life before electric irons reveals why other more efficient methods would come to be valued so highly in the future. Wrinkle removal was just one of many challenges that ironing posed. It was difficult to manage time and physical energy use with other sources of fuel.
+[^1]1. Animas Museum, “Ironing,” accessed December 10, 2026, https://animasmuseum.org/online_exhibits/pumping_iron/pumping_iron3.html.
 
 Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives was full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
 
