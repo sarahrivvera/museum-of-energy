@@ -158,7 +158,6 @@ My 3D printed model electric iron is more than just a wrinkle remover. It shows 
 
 ---
 
-## Bibliography
 
 
 ## Bibliography
