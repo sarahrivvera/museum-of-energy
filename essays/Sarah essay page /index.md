@@ -147,9 +147,6 @@ My 3D printed model electric iron is more than just a wrinkle remover. It shows 
 [^16]: Montaño, *Electrifying Mexico*, 199.
  
 
-{% include typography/pullquote.html text="A pull quote lifts a line out of the argument so a reader scanning the page still meets it." %}
-
-Add as many sections as your webpage essay needs. Delete the ones it does not.
 
 ---
 
