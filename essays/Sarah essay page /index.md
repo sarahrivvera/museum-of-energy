@@ -104,7 +104,8 @@ In truth, companies were selling more than just irons. They were marketing more 
 
 [^11]: Montaño, *Electrifying Mexico*, 201–202.
 
-![Electric iron print](IMG_6512.jpeg)
+![Electric iron print](IMG_6512.jpeg)<img src="photo.jpg" alt="My photo" width="400" />
+
 
 ![Electric iron print](IMG_6513.jpeg)
 
