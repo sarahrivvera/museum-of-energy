@@ -42,7 +42,7 @@ Ironing was also unpleasant during the warm months because of the high temperatu
 
 At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status[^4].
 
-I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^5]. Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
+I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above[^5]. Prior to the existence oaf more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
 
 Understanding life before electric irons reveals why other more efficient methods would come to be valued so highly in the future. Wrinkle removal was just one of many challenges that ironing posed. It was difficult to manage time and physical energy use with other sources of fuel.
 
@@ -53,6 +53,12 @@ Looking at some of these early methods showed me that what we think of as histor
 
 
 [^2]: 2. Reading Museum Service, Victorian Home Life, 5,
+
+[^3] 3. Old Treasury Building, “In the Home: Laundry,”
+
+[^4] 4. Smithsonian Institution, National Museum of American History, “‘Mrs. Potts’ Sad Iron,”
+
+[^5] 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies
 
 ## This is a section header - replace this text with a section title for your web essay
 
