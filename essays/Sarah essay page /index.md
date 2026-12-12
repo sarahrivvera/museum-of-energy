@@ -65,12 +65,12 @@ Looking at some of these early methods showed me that what we think of as histor
 
 ![Electric iron Advertisement](IMG_5912.JPG)
 
-*Figure 1. Waage Electric Company advertisement promoting the convenience of electric irons. Source: Old & Interesting.*
+*Figure 2. Waage Electric Company advertisement promoting the convenience of electric irons. Source: Old & Interesting.*
 
 
 ![Electric iron Advertisement](IMG_5915.JPG)
 
-*Figure 2. Dalli Smokeless Fuel Company advertisement demonstrating the relationship between ironing, domestic labor, and social class. Source: Old & Interesting.*
+*Figure 3. Dalli Smokeless Fuel Company advertisement demonstrating the relationship between ironing, domestic labor, and social class. Source: Old & Interesting.*
 
 
 
