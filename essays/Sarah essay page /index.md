@@ -21,7 +21,7 @@ tags:
   - electrification
 ---
 
-# History of The Electric Iron
+# Essay 1: History of The Electric Iron
 
 The electric iron is an everyday object that shows how electricity changed people's lives. Today, ironing clothes might seem like a normal household task, but electric irons made the process easier and more convenient than older methods. Before electric irons became common, people used irons that had to be heated on a stove or another heat source.
 
