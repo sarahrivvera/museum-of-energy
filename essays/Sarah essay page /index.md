@@ -1,8 +1,8 @@
 ---
-title: The Electric iron
+title: The Electric Iron
 layout: base
 author: Sarah Rivera
-date: 2026-01-01
+date: 2026-12-11
 header-title: Electric Iron
 header-image: images/
 header-tier: banner
@@ -10,16 +10,18 @@ header-position: center 38%
 thumbnail: electriciron.jpeg
 summary: The household item that changed the way women work.
 geo: [43.5197, -112.0469]
-placename: Argonne National Laboratory in Idaho
+placename: 
 medium: 
 object-date: 1951
-collection: 
+collection: Museum of Energy
 tags:
-  - nuclear
-  - civilian
+  - electricity
+  - domestic labor
+  - household technology
+  - electrification
 ---
 
-# History of the Electric Iron
+# History of The Electric Iron
 
 The electric iron is an everyday object that shows how electricity changed people's lives. Today, ironing clothes might seem like a normal household task, but electric irons made the process easier and more convenient than older methods. Before electric irons became common, people used irons that had to be heated on a stove or another heat source.
 
@@ -35,13 +37,13 @@ Another type of iron, the box iron, is designed with a small compartment in whic
 
 Ironing was also unpleasant during the warm months because of the high temperature produced by stoves used to heat the irons. Heavy irons also increased physical strain.[^3] 
 
-At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status.[^4]
+At this time women were expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status.[^4]
 
-I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above. Schivelbusch explains how advancements in lighting technology gradually reduced people's dependence on natural conditions. Similarly, the introduction of the electric iron reduced people's dependence on traditional sources of heat, such as coal and fire.[^5] Prior to the existence oaf more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
+I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above. Schivelbusch explains how advancements in lighting technology gradually reduced people's dependence on natural conditions. Similarly, the introduction of the electric iron reduced people's dependence on traditional sources of heat, such as coal and fire.[^5] Prior to the existence of more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
 
 Understanding life before electric irons reveals why other more efficient methods would come to be valued so highly in the future. Wrinkle removal was just one of many challenges that ironing posed. It was difficult to manage time and physical energy use with other sources of fuel.
 
-Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives was full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
+Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives were full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
 
 
 [^1]: Animas Museum, “Ironing,” https://animasmuseum.org/online_exhibits/pumping_iron/pumping_iron3.html.
@@ -60,12 +62,12 @@ Looking at some of these early methods showed me that what we think of as histor
 
 
 
-![Electric iron adverstisment](IMG_5912.JPG)
+![Electric iron Advertisement](IMG_5912.JPG)
 
 *Figure 1. Waage Electric Company advertisement promoting the convenience of electric irons. Source: Old & Interesting.*
 
 
-![Electric iron advertisment](IMG_5915.JPG)
+![Electric iron Advertisement](IMG_5915.JPG)
 
 *Figure 2. Dalli Smokeless Fuel Company advertisement demonstrating the relationship between ironing, domestic labor, and social class. Source: Old & Interesting.*
 
@@ -87,7 +89,7 @@ Although the Dalli iron is not electric, similar strategies are used in both typ
 
 Social class is also incorporated in these ads. In the case of the Dalli ad, use of the term “servants” is telling. Most people who purchased this iron wouldn’t have been the ones using it. According to Montaño, the acquisition of modern appliances was also used to show off middle class status by Mexican families who also had servants do the actual labor.[^10] Also, in her writing, Montaño compares Mexican and American advertisements and shows that modern appliances, like the iron, further supported racism.[^11]
 
-I found interesting how although the technology was updated, what was expected of women remained the same in each advertisement. They did not attempt to understand the cause of women’s plight but instead focused on giving her advanced technology to deal with her burden.
+I found it interesting how although the technology was updated, what was expected of women remained the same in each advertisement. They did not attempt to understand the cause of women’s plight but instead focused on giving her advanced technology to deal with her burden.
 
 In truth, companies were selling more than just irons. They were marketing more abstract ideas as well like, happiness, social status and having a well run household. These advertisements show that while companies market more technically improved devices to the public, they base much of their marketing strategy on societal standards and views.
 
@@ -119,9 +121,9 @@ In truth, companies were selling more than just irons. They were marketing more 
 
 ## Essay 3: The Electric Iron
 
-For the Museum of Energy, I decided to build a 3D model of a 1930’s electric iron. Often when we think of energy we think of larger innovations such as power plants, factories, and the electrical grid. For my project I wanted to explore energy as experienced by individuals on a more personal level. This particular model of iron is basic, but the story of why and how it came into being, and the effect it had on individual, and particularly gender based, labor in the home is complicated and extensive.
+For the Museum of Energy, I decided to build a 3D model of a 1930s electric iron. Often when we think of energy we think of larger innovations such as power plants, factories, and the electrical grid. For my project I wanted to explore energy as experienced by individuals on a more personal level. This particular model of iron is basic, but the story of why and how it came into being, and the effect it had on individual, and particularly gender based, labor in the home is complicated and extensive.
 ### The history and design of the electric iron
-During the early 1900’s we see the beginning of the extensive use of domestic electric appliances. At this time electricity was expanding into more homes allowing individuals to find alternate ways of performing household tasks.
+During the early 1900s we see the beginning of the extensive use of domestic electric appliances. At this time electricity was expanding into more homes allowing individuals to find alternate ways of performing household tasks.
 An analysis of the construction of an electric iron helps to explain how it functions. Heat is distributed to the clothing by the metal plate. A smaller pointy end allows ironing of smaller pieces of cloth. The handle protects the user’s hand from the heat of the iron. Though rudimentary, these are features of the first iron that would come to set standard functions in all future irons to be built.
 An electric iron is designed with an electric heater within the metal body. When electricity passes through the heater, it causes the heater to release heat energy to the metal body of the iron which the user presses on the wrinkled cloth to smooth it out. This was a vast improvement from older style irons that needed to be reheated on a stove.
 This allowed the user to move and work more freely as they didn’t need to stay near a stove. According to Montaño, with an electric iron users were finally able to iron clothes in other parts of the house that had electricity as well as being away from the stove.[^12]
