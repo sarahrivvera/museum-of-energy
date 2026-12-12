@@ -37,32 +37,37 @@ Ironing was also unpleasant during the warm months because of the high temperatu
 
 At this time women was expected to do the cooking, cleaning, washing and ironing for the household. Households who could afford to hire help did, whilst families on a lower income were left to do the work themselves. This variation would depend greatly on social status.[^4]
 
-I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above.[^5] Prior to the existence oaf more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
+I found Disenchanted Night by Wolfgang Schivelbusch, to be relevant in showing how some everyday practices depended on the availability of different types of energy sources. Although his book mainly deals with use of artificial light, some of his ideas apply to the domestic activities mentioned above. Schivelbusch explains how advancements in lighting technology gradually reduced people's dependence on natural conditions. Similarly, the introduction of the electric iron reduced people's dependence on traditional sources of heat, such as coal and fire.[^5] Prior to the existence oaf more modern means of using electricity to power items in the home, people had to adjust their schedule to make use of different types of energy.
 
 Understanding life before electric irons reveals why other more efficient methods would come to be valued so highly in the future. Wrinkle removal was just one of many challenges that ironing posed. It was difficult to manage time and physical energy use with other sources of fuel.
 
 Looking at some of these early methods showed me that what we think of as history of energy use is really just a history of household chores. Prior to the use of electricity people’s day to day lives was full of such chores, and depending on available energy, the chores could vary from easy to incredibly hard.
 
 
-[^1]: 1. Animas Museum, Ironing, 
+[^1]: Animas Museum, “Ironing,” https://animasmuseum.org/online_exhibits/pumping_iron/pumping_iron3.html.
 
 
-[^2]: 2. Reading Museum Service, Victorian Home Life, 5,
+[^2]: Reading Museum Service, *Victorian Home Life*, 5, https://collections.readingmuseum.org.uk/pdfs/H11.pdf.
 
 
-[^3]: 3. Old Treasury Building, “In the Home: Laundry,”
+[^3]: Old Treasury Building, “In the Home: Laundry,” https://www.oldtreasurybuilding.org.au/lost-jobs/in-the-home/laundry/.
 
 
-[^4]: 4. Smithsonian Institution, National Museum of American History, “‘Mrs. Potts’ Sad Iron,”
+[^4]: Smithsonian Institution, National Museum of American History, “‘Mrs. Potts’ Sad Iron,” https://www.americanhistory.si.edu/collections/object/nmah_2044696.
 
 
-[^5]: 5. Wolfgang Schivelbusch, Disenchanted Night: The Industrialization of Light in the Nineteenth Century, trans. Angela Davies
+[^5]: Wolfgang Schivelbusch, *Disenchanted Night: The Industrialization of Light in the Nineteenth Century* (University of California Press, 1988), 90–91.
 
 
 
 ![Electric iron adverstisment](IMG_5912.JPG)
 
+*Figure 1. Waage Electric Company advertisement promoting the convenience of electric irons. Source: Old & Interesting.*
+
+
 ![Electric iron advertisment](IMG_5915.JPG)
+
+*Figure 2. Dalli Smokeless Fuel Company advertisement demonstrating the relationship between ironing, domestic labor, and social class. Source: Old & Interesting.*
 
 
 
@@ -87,13 +92,13 @@ I found interesting how although the technology was updated, what was expected o
 In truth, companies were selling more than just irons. They were marketing more abstract ideas as well like, happiness, social status and having a well run household. These advertisements show that while companies market more technically improved devices to the public, they base much of their marketing strategy on societal standards and views.
 
 
-[^6]: Waage Electric Company, “Better than THREE irons!,” advertisement, 1920s, reproduced in Old & Interesting
+[^6]: Waage Electric Company, “Better than THREE irons!,” advertisement, 1920s, https://www.oldandinteresting.com/vintage-electric-irons.aspx.
 
 
 [^7]: Diana Montaño, *Electrifying Mexico: Technology and the Transformation of a Modern City* (Austin: University of Texas Press, 2021), 197–199.
 
 
-[^8]: Dalli Smokeless Fuel Company, “Marriage Troubles Avoided,” advertisement, n.d., reproduced in Old & Interesting
+[^8]: Dalli Smokeless Fuel Company, “Marriage Troubles Avoided,” advertisement, n.d., https://www.oldandinteresting.com/dalli-irons.aspx.
 
 
 [^9]: Montaño, *Electrifying Mexico*, 204–207.
@@ -153,7 +158,7 @@ My 3D printed model electric iron is more than just a wrinkle remover. It shows 
 [^13]: Jane Bennett, “The Agency of Assemblages and the North American Blackout,” *Public Culture* 17, no. 3 (2005): 445–446.
 
 
-[^14]: Benjamin Robert Siegel, “The Ideological Origins of the Green Revolution,” in *Hungry Nation: Food, Famine, and the Making of Modern India* (Cambridge: Cambridge University Press, 2018), 187.
+[^14]: Benjamin Robert Siegel, “The Ideological Origins of the Green Revolution,” in *Hungry Nation: Food, Famine, and the Making of Modern India* (Cambridge University Press, 2018), 187.
 
 
 [^15]: Chandra Bhimull et al., “Systemic and Epistemic Racism in the History of Technology,” *Technology and Culture* 63, no. 4 (2022): 935–936.
