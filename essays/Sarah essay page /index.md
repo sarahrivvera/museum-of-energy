@@ -26,6 +26,7 @@ tags:
 The electric iron is an everyday object that shows how electricity changed people's lives. Today, ironing clothes might seem like a normal household task, but electric irons made the process easier and more convenient than older methods. Before electric irons became common, people used irons that had to be heated on a stove or another heat source.
 
 ![Electric iron](electriciron-1.jpeg)
+*Figure 1. Vintage electric iron used as the reference for my 3D-printed model. Image source: [Phaletx](https://phaletx.com/?j=811316971100).*
 
 ## Life Before the Electric Iron 
 
@@ -180,13 +181,15 @@ My 3D printed model electric iron is more than just a wrinkle remover. It shows 
 
 - Bennett, Jane. **The Agency of Assemblages and the North American Blackout**. Public Culture, 2005.
 
-- Bhimull, Chandra, et al. **Systemic and Epistemic Racism in the History of Technology**. Technology and Culture, 2022.
+- Bhimull, Chandra, Gabrielle Hecht, Edward Jones-Imhotep, Chakanetsa Mavhunga, Lisa Nakamura, and Asif Siddiqi. **Systemic and Epistemic Racism in the History of Technology**. Technology and Culture, 2022.
 
 - Dalli Smokeless Fuel Company. **Marriage Troubles Avoided**. Dalli Smokeless Fuel Company, n.d.
 
 - Montaño, Diana. **Electrifying Mexico: Technology and the Transformation of a Modern City**. University of Texas Press, 2021.
 
 - Old Treasury Building. **In the Home: Laundry**. Old Treasury Building, n.d.
+
+- Phaletx. **Vintage Iron**. Photograph, n.d. [Image source](https://phaletx.com/?j=811316971100).
 
 - Reading Museum Service. **Victorian Home Life**. Reading Museum Service, n.d.
 
